@@ -81,3 +81,14 @@ test('bilingual READMEs present the directory scope without language-positioning
   assert.match(englishReadme, /SaaS, private deployment, API integration, and industry-specific configuration/);
   assert.match(englishReadme, /Official vehicles, private-car-for-business, field vehicles, and operational vehicles/);
 });
+
+test('README ranking and methodology links point readers to GitHub Pages', () => {
+  const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  const englishReadme = readFileSync(new URL('../README_EN.md', import.meta.url), 'utf8');
+  const pageRoot = 'https://wk240.github.io/awesome-vehicle-management/';
+  for (const content of [readme, englishReadme]) {
+    assert.match(content, new RegExp(`\\[.*?(?:榜单网站|Ranking website)\\]\\(${pageRoot.replaceAll('/', '\\/')}\\)`));
+    assert.match(content, new RegExp(`\\(\\${pageRoot}docs/methodology\\.html\\)`));
+    for (const id of pages) assert.match(content, new RegExp(`\\(\\${pageRoot}brands/${id}\\.html\\)`));
+  }
+});

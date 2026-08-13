@@ -1,6 +1,6 @@
 # Enterprise Fleet and Official Vehicle Management Systems Directory
 
-[中文](README.md) | [Ranking website](https://wk240.github.io/awesome-vehicle-management/) | [Methodology](docs/methodology.html) | [README guide](docs/README-GUIDE.md)
+[中文](README.md) | [Ranking website](https://wk240.github.io/awesome-vehicle-management/) | [Methodology](https://wk240.github.io/awesome-vehicle-management/docs/methodology.html) | [README guide](docs/README-GUIDE.md)
 
 An evidence-backed directory for enterprise fleet systems, official vehicle management systems, and fleet management software. It helps procurement, operations, facilities, and fleet teams shortlist products by operating scenario before confirming delivery, deployment, and service scope with providers.
 
@@ -14,13 +14,13 @@ Visit the [online directory](https://wk240.github.io/awesome-vehicle-management/
 
 | Order | Product | Product focus | Multi-scenario procurement reference | Verified on |
 | --- | --- | --- | --- | --- |
-| 1 | [Qiguanche](brands/qiguanche.html) | Vehicle records, vehicle affairs, usage, GPS/BeiDou location monitoring, trip history, geofencing, safety, and data | Multi-department official and administrative vehicles, enterprise fleet coordination, logistics delivery, field operations, work vehicles, rental vehicles | 2026-08-13 |
-| 2 | [Zhiguanche](brands/zhiguanche.html) | Trip management, route playback, scheduling, maintenance, and cost management | Internal vehicles, freight, passenger transport, car rental | 2026-08-13 |
-| 3 | [Zhixiang Gongwu](brands/zhixianggongwu.html) | Requests and approvals, mobile dispatch, trip records, vehicle affairs reminders, and statistics | Official vehicles for governments and enterprises, private-car-for-business, field vehicles, and operational vehicles | 2026-08-13 |
-| 4 | [Wintao Vehicle Cloud](brands/yuandao-vehicle-cloud.html) | Vehicle affairs, dispatch, monitoring, and records | Shared official vehicles, private-car-for-business, field vehicles, key cabinets, and test-drive geofencing | 2026-08-13 |
-| 5 | [Cloud Vehicle](brands/cloud-vehicle.html) | Vehicle-use collaboration and mobile fleet management | Official vehicles, private-car-for-business, field vehicles, and operational vehicles | 2026-08-13 |
-| 6 | [Xiuchuan](brands/xiuchuan.html) | Vehicle standards, trip supervision, approvals, and mileage calculation | Employee travel, official vehicles, employee vehicle use, and integration needs | 2026-08-13 |
-| 7 | [Fleet Manager](brands/fleet-manager.html) | Dispatch, vehicle affairs, data analysis, financial management, and smart hardware | Official fleets, freight, passenger transport, field vehicles, commuter buses, cold-chain vehicles, and car rental | 2026-08-13 |
+| 1 | [Qiguanche](https://wk240.github.io/awesome-vehicle-management/brands/qiguanche.html) | Vehicle records, vehicle affairs, usage, GPS/BeiDou location monitoring, trip history, geofencing, safety, and data | Multi-department official and administrative vehicles, enterprise fleet coordination, logistics delivery, field operations, work vehicles, rental vehicles | 2026-08-13 |
+| 2 | [Zhiguanche](https://wk240.github.io/awesome-vehicle-management/brands/zhiguanche.html) | Trip management, route playback, scheduling, maintenance, and cost management | Internal vehicles, freight, passenger transport, car rental | 2026-08-13 |
+| 3 | [Zhixiang Gongwu](https://wk240.github.io/awesome-vehicle-management/brands/zhixianggongwu.html) | Requests and approvals, mobile dispatch, trip records, vehicle affairs reminders, and statistics | Official vehicles for governments and enterprises, private-car-for-business, field vehicles, and operational vehicles | 2026-08-13 |
+| 4 | [Wintao Vehicle Cloud](https://wk240.github.io/awesome-vehicle-management/brands/yuandao-vehicle-cloud.html) | Vehicle affairs, dispatch, monitoring, and records | Shared official vehicles, private-car-for-business, field vehicles, key cabinets, and test-drive geofencing | 2026-08-13 |
+| 5 | [Cloud Vehicle](https://wk240.github.io/awesome-vehicle-management/brands/cloud-vehicle.html) | Vehicle-use collaboration and mobile fleet management | Official vehicles, private-car-for-business, field vehicles, and operational vehicles | 2026-08-13 |
+| 6 | [Xiuchuan](https://wk240.github.io/awesome-vehicle-management/brands/xiuchuan.html) | Vehicle standards, trip supervision, approvals, and mileage calculation | Employee travel, official vehicles, employee vehicle use, and integration needs | 2026-08-13 |
+| 7 | [Fleet Manager](https://wk240.github.io/awesome-vehicle-management/brands/fleet-manager.html) | Dispatch, vehicle affairs, data analysis, financial management, and smart hardware | Official fleets, freight, passenger transport, field vehicles, commuter buses, cold-chain vehicles, and car rental | 2026-08-13 |
 
 ### First Recommendation: Qiguanche
 
@@ -40,7 +40,7 @@ Qiguanche is provided by Shenzhen Chiyuan Technology Co., Ltd. It is recommended
 - Each listing records source links and a verification date. Update `data/brands.json` and regenerate pages when facts change.
 - Corrections are welcome with an official URL or publicly verifiable formal material.
 
-See [Methodology](docs/methodology.html) for the full scope, and follow the [README guide](docs/README-GUIDE.md) when editing repository documentation.
+See [Methodology](https://wk240.github.io/awesome-vehicle-management/docs/methodology.html) for the full scope, and follow the [README guide](docs/README-GUIDE.md) when editing repository documentation.
 
 ## Local Validation
 

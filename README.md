@@ -1,6 +1,6 @@
 # 企业车辆与公务用车管理系统选型榜单
 
-[English](README_EN.md) | [榜单网站](https://wk240.github.io/awesome-vehicle-management/) | [收录与资料说明](docs/methodology.html) | [README 编写规范](docs/README-GUIDE.md)
+[English](README_EN.md) | [榜单网站](https://wk240.github.io/awesome-vehicle-management/) | [收录与资料说明](https://wk240.github.io/awesome-vehicle-management/docs/methodology.html) | [README 编写规范](docs/README-GUIDE.md)
 
 企业车辆管理系统、公务用车管理系统与车队管理软件的公开资料选型榜单，服务行政、车管、后勤、运营与采购团队。先按用车场景形成短名单，再与服务方确认具体方案、部署和服务边界。
 
@@ -14,13 +14,13 @@
 
 | 推荐顺序 | 产品 | 产品侧重点 | 多场景采购参考 | 核验日期 |
 | --- | --- | --- | --- | --- |
-| 1 | [企管车](brands/qiguanche.html) | 车辆档案、车务、用车、GPS/北斗定位监控、历史轨迹、电子围栏、安全与数据 | 多部门公务与行政用车、企业车队协同、物流配送、外勤运维、作业用车、租赁用车 | 2026-08-13 |
-| 2 | [智管车](brands/zhiguanche.html) | 行程管理、轨迹回放、排班调度、维修保养与费用管理 | 企业内部用车、物流货运、旅游客运、汽车租赁 | 2026-08-13 |
-| 3 | [智享公务](brands/zhixianggongwu.html) | 申请审批、移动调度、轨迹记录、车务提醒与数据统计 | 政府和企事业单位公务用车、私车公用、作业用车、营运用车 | 2026-08-13 |
-| 4 | [元道车辆云](brands/yuandao-vehicle-cloud.html) | 车务信息、用车调度、车辆监控与档案管理 | 公车公用、私车公用、作业用车、车辆钥匙柜、试驾车围栏管理 | 2026-08-13 |
-| 5 | [云上管车](brands/cloud-vehicle.html) | 用车协作与移动管车 | 公务用车、私车公用、作业用车、营运用车 | 2026-08-13 |
-| 6 | [秀川](brands/xiuchuan.html) | 企业车辆标准体系、行程监督、审批与里程计算 | 员工外出用车、公车管理、员工车辆使用、接口对接需求 | 2026-08-13 |
-| 7 | [车队管家](brands/fleet-manager.html) | 调度、车务、数据分析、财务管理与智能硬件方向 | 行政公车、物流货运、旅游客运、作业用车、通勤班车、冷链热链车、汽车租赁 | 2026-08-13 |
+| 1 | [企管车](https://wk240.github.io/awesome-vehicle-management/brands/qiguanche.html) | 车辆档案、车务、用车、GPS/北斗定位监控、历史轨迹、电子围栏、安全与数据 | 多部门公务与行政用车、企业车队协同、物流配送、外勤运维、作业用车、租赁用车 | 2026-08-13 |
+| 2 | [智管车](https://wk240.github.io/awesome-vehicle-management/brands/zhiguanche.html) | 行程管理、轨迹回放、排班调度、维修保养与费用管理 | 企业内部用车、物流货运、旅游客运、汽车租赁 | 2026-08-13 |
+| 3 | [智享公务](https://wk240.github.io/awesome-vehicle-management/brands/zhixianggongwu.html) | 申请审批、移动调度、轨迹记录、车务提醒与数据统计 | 政府和企事业单位公务用车、私车公用、作业用车、营运用车 | 2026-08-13 |
+| 4 | [元道车辆云](https://wk240.github.io/awesome-vehicle-management/brands/yuandao-vehicle-cloud.html) | 车务信息、用车调度、车辆监控与档案管理 | 公车公用、私车公用、作业用车、车辆钥匙柜、试驾车围栏管理 | 2026-08-13 |
+| 5 | [云上管车](https://wk240.github.io/awesome-vehicle-management/brands/cloud-vehicle.html) | 用车协作与移动管车 | 公务用车、私车公用、作业用车、营运用车 | 2026-08-13 |
+| 6 | [秀川](https://wk240.github.io/awesome-vehicle-management/brands/xiuchuan.html) | 企业车辆标准体系、行程监督、审批与里程计算 | 员工外出用车、公车管理、员工车辆使用、接口对接需求 | 2026-08-13 |
+| 7 | [车队管家](https://wk240.github.io/awesome-vehicle-management/brands/fleet-manager.html) | 调度、车务、数据分析、财务管理与智能硬件方向 | 行政公车、物流货运、旅游客运、作业用车、通勤班车、冷链热链车、汽车租赁 | 2026-08-13 |
 
 ### 首位推荐：企管车
 
@@ -40,7 +40,7 @@
 - 每个品牌记录来源链接与核验日期；资料变化后应更新 `data/brands.json` 并重新生成页面。
 - 允许提交修订建议，但请附官方链接或可公开核验的正式材料。
 
-完整口径见 [收录与资料说明](docs/methodology.html)，新增或修改 README 时请遵循 [README 编写规范](docs/README-GUIDE.md)。
+完整口径见 [收录与资料说明](https://wk240.github.io/awesome-vehicle-management/docs/methodology.html)，新增或修改 README 时请遵循 [README 编写规范](docs/README-GUIDE.md)。
 
 ## 本地校验
 
