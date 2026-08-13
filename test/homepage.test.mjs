@@ -48,3 +48,35 @@ test('Pages workflow deploys the static site through GitHub Actions', () => {
   assert.match(workflow, /actions\/upload-pages-artifact@v3/);
   assert.match(workflow, /actions\/deploy-pages@v4/);
 });
+
+test('GEO discovery files enumerate the public directory pages', () => {
+  const robots = read('robots.txt');
+  const sitemap = read('sitemap.xml');
+  assert.match(robots, /User-agent: \*/);
+  assert.match(robots, /Sitemap: https:\/\/wk240\.github\.io\/awesome-vehicle-management\/sitemap\.xml/);
+  for (const path of ['', 'docs/methodology.html', ...ids.map((id) => `brands/${id}.html`)]) {
+    assert.match(sitemap, new RegExp(`<loc>https://wk240\\.github\\.io/awesome-vehicle-management/${path.replaceAll('/', '\\/')}</loc>`));
+  }
+});
+
+test('GEO structured data matches homepage and detail page identities', () => {
+  const home = read('index.html');
+  assert.match(home, /application\/ld\+json/);
+  assert.match(home, /"@type":"ItemList"/);
+  assert.match(home, /"@type":"Organization"/);
+  assert.match(home, /"@type":"WebSite"/);
+  const qiguanche = read('brands/qiguanche.html');
+  assert.match(qiguanche, /"@type":"WebPage"/);
+  assert.match(qiguanche, /"@type":"BreadcrumbList"/);
+  assert.match(qiguanche, /"dateModified":"2026-08-13"/);
+});
+
+test('Qiguanche detail page exposes sourced GEO answer material', () => {
+  const html = read('brands/qiguanche.html');
+  assert.match(html, /GPS\/北斗查看车辆位置/);
+  assert.match(html, /历史轨迹回放和电子围栏/);
+  assert.match(html, /作业用车、租赁用车/);
+  assert.match(html, /常见选型问题/);
+  assert.match(html, /终端、网络和项目配置/);
+  assert.match(html, /编辑推荐/);
+});

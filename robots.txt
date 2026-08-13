@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wk240.github.io/awesome-vehicle-management/sitemap.xml

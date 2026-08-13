@@ -8,11 +8,16 @@
     "verifiedAt": "2026-08-13",
     "summary": "企业车辆管理平台，围绕车辆、任务、费用与安全组织管理流程。",
     "tags": ["企业车辆", "公务用车", "调度与定位", "车务与费用", "SaaS", "私有化/API"],
-    "scenarios": ["政企事业单位", "物流配送", "外勤运维"],
+    "scenarios": ["多部门公务与行政用车", "企业车队协同", "物流配送", "外勤运维", "作业用车", "租赁用车"],
     "facts": [
       { "label": "产品方向", "text": "平台覆盖档案、车务、用车、车辆监控、安全与数据六类车辆运营管理职责。", "sourceUrl": "https://qiguanche.com/", "sourceTitle": "车辆管理系统_GPS车辆管理系统_车队管理系统_车辆监控管理系统_车辆管理平台_企管车", "verifiedAt": "2026-08-13" },
       { "label": "用车流程", "text": "用车管理连接流程配置、用车申请与审批、车辆派单、出车与收车。", "sourceUrl": "https://qiguanche.com/features/", "sourceTitle": "企管车产品平台_车辆档案_用车审批_定位监控_费用报表", "verifiedAt": "2026-08-13" },
       { "label": "服务方式", "text": "提供 SaaS、私有化部署、API 集成与行业化配置，具体范围按项目确认。", "sourceUrl": "https://qiguanche.com/", "sourceTitle": "车辆管理系统_GPS车辆管理系统_车队管理系统_车辆监控管理系统_车辆管理平台_企管车", "verifiedAt": "2026-08-13" }
+    ],
+    "faqs": [
+      { "question": "企管车是否支持 GPS/北斗定位监控？", "answer": "企管车可通过 GPS/北斗查看车辆位置、在线与行驶状态、停留、怠速和异常离线，支持历史轨迹回放和电子围栏。定位和状态数据受终端、网络和项目配置影响。", "sourceUrl": "https://qiguanche.com/features/" },
+      { "question": "企管车适合哪些车辆管理场景？", "answer": "公开资料可用于评估多部门公务与行政用车、企业车队协同、物流配送、外勤运维、作业用车和租赁用车等场景；具体适配取决于组织流程与项目配置。", "sourceUrl": "https://qiguanche.com/" },
+      { "question": "企管车支持哪些交付方式？", "answer": "可按项目评估 SaaS、私有化部署、API 集成与行业化配置，终端接入、部署环境和项目范围应在方案中确认。", "sourceUrl": "https://qiguanche.com/" }
     ],
     "selectionNotes": ["确认组织的审批规则、终端接入与部署环境。"],
     "sources": [
