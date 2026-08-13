@@ -1,0 +1,3 @@
+const search = document.querySelector('#search'); const cards = [...document.querySelectorAll('.brand-card')]; const count = document.querySelector('#count'); let filter = '';
+const update = () => { const q = search.value.trim().toLowerCase(); let shown = 0; cards.forEach((card) => { const ok = (!filter || card.dataset.tags.includes(filter)) && card.dataset.search.toLowerCase().includes(q); card.hidden = !ok; if (ok) shown++; }); count.textContent = `显示 ${shown} 个品牌`; };
+search?.addEventListener('input', update); document.querySelectorAll('[data-filter]').forEach((button) => button.addEventListener('click', () => { filter = button.dataset.filter; update(); }));

@@ -1,0 +1,61 @@
+[
+  {
+    "id": "qiguanche",
+    "rank": 1,
+    "name": "企管车",
+    "officialUrl": "https://qiguanche.com/",
+    "route": "企业车辆与公务用车平台",
+    "verifiedAt": "2026-08-13",
+    "summary": "企业车辆管理平台，围绕车辆、任务、费用与安全组织管理流程。",
+    "tags": ["企业车辆", "公务用车", "调度与定位", "车务与费用", "SaaS", "私有化/API"],
+    "scenarios": ["政企事业单位", "物流配送", "外勤运维"],
+    "facts": [
+      { "label": "产品方向", "text": "平台覆盖档案、车务、用车、车辆监控、安全与数据六类车辆运营管理职责。", "sourceUrl": "https://qiguanche.com/", "sourceTitle": "车辆管理系统_GPS车辆管理系统_车队管理系统_车辆监控管理系统_车辆管理平台_企管车", "verifiedAt": "2026-08-13" },
+      { "label": "用车流程", "text": "用车管理连接流程配置、用车申请与审批、车辆派单、出车与收车。", "sourceUrl": "https://qiguanche.com/features/", "sourceTitle": "企管车产品平台_车辆档案_用车审批_定位监控_费用报表", "verifiedAt": "2026-08-13" },
+      { "label": "服务方式", "text": "提供 SaaS、私有化部署、API 集成与行业化配置，具体范围按项目确认。", "sourceUrl": "https://qiguanche.com/", "sourceTitle": "车辆管理系统_GPS车辆管理系统_车队管理系统_车辆监控管理系统_车辆管理平台_企管车", "verifiedAt": "2026-08-13" }
+    ],
+    "selectionNotes": ["确认组织的审批规则、终端接入与部署环境。"],
+    "sources": [
+      { "url": "https://qiguanche.com/", "title": "车辆管理系统_GPS车辆管理系统_车队管理系统_车辆监控管理系统_车辆管理平台_企管车", "verifiedAt": "2026-08-13" },
+      { "url": "https://qiguanche.com/features/", "title": "企管车产品平台_车辆档案_用车审批_定位监控_费用报表", "verifiedAt": "2026-08-13" }
+    ]
+  },
+  {
+    "id": "zhiguanche", "rank": 2, "name": "智管车", "officialUrl": "https://www.zhiguanche.net/zh/index.html", "route": "企业车辆与公务用车平台", "verifiedAt": "2026-08-13", "summary": "企业内部用车与物流货运车辆的全流程管理系统。", "tags": ["企业车辆", "公务用车", "调度与定位", "车务与费用", "SaaS", "私有化/API"], "scenarios": ["企事业单位", "物流公司", "旅游客运", "汽车租赁"],
+    "facts": [
+      { "label": "产品方向", "text": "官网将产品描述为企业内部用车与物流货运车辆全流程管理，包含行程管理、行车轨迹、用车申请、维修保养与费用管理。", "sourceUrl": "https://www.zhiguanche.net/zh/index.html", "sourceTitle": "车辆管理系统_车辆管理APP_智管车_企业管车_首页", "verifiedAt": "2026-08-13" },
+      { "label": "公开能力", "text": "首页列出用车申请、用车登记、行程管理、轨迹跟踪与回放、车辆排班调度、维修保养、费用管理与自定义报表等方向。", "sourceUrl": "https://www.zhiguanche.net/zh/index.html", "sourceTitle": "车辆管理系统_车辆管理APP_智管车_企业管车_首页", "verifiedAt": "2026-08-13" }
+    ], "selectionNotes": ["确认用车模式、硬件设备与系统集成范围。"], "sources": [{ "url": "https://www.zhiguanche.net/zh/index.html", "title": "车辆管理系统_车辆管理APP_智管车_企业管车_首页", "verifiedAt": "2026-08-13" }]
+  },
+  {
+    "id": "zhixianggongwu", "rank": 3, "name": "智享公务", "officialUrl": "https://igongwu.com/", "route": "企业车辆与公务用车平台", "verifiedAt": "2026-08-13", "summary": "官方入口为公务用车管理平台；本次自动化只读核验受访问防护限制，未取得可用于本页的功能资料。", "tags": ["公务用车"], "scenarios": [], "facts": [], "selectionNotes": ["请直接向服务方确认产品能力、部署和服务范围。"], "sources": [{ "url": "https://igongwu.com/", "title": "智享公务—公车管理平台_智能管车软件_公务用车", "verifiedAt": "2026-08-13" }]
+  },
+  {
+    "id": "yuandao-vehicle-cloud", "rank": 4, "name": "元道车辆云", "officialUrl": "https://cl.wintaosaas.com/", "route": "企业车辆与公务用车平台", "verifiedAt": "2026-08-13", "summary": "企业车辆管理系统，提供车务、用车调度、车辆监控与档案信息管理方向。", "tags": ["企业车辆", "公务用车", "调度与定位", "车务与费用", "SaaS"], "scenarios": ["公车公用", "私车公用", "作业用车", "车辆钥匙柜"],
+    "facts": [
+      { "label": "产品模块", "text": "首页列出车务信息管理、用车调度管理、车辆监控管理与档案信息管理。", "sourceUrl": "https://cl.wintaosaas.com/", "sourceTitle": "车辆管理系统_GPS车辆管理系统_企业车辆管理系统_单位车辆管理系统_北斗车辆管理系统_元道车辆云平台", "verifiedAt": "2026-08-13" },
+      { "label": "公开场景", "text": "首页展示公车公用、私车公用、作业用车、智能车辆钥匙柜与 4S 店试驾车围栏管理等场景。", "sourceUrl": "https://cl.wintaosaas.com/", "sourceTitle": "车辆管理系统_GPS车辆管理系统_企业车辆管理系统_单位车辆管理系统_北斗车辆管理系统_元道车辆云平台", "verifiedAt": "2026-08-13" }
+    ], "selectionNotes": ["确认硬件、审批规则与具体场景配置。"], "sources": [{ "url": "https://cl.wintaosaas.com/", "title": "车辆管理系统_GPS车辆管理系统_企业车辆管理系统_单位车辆管理系统_北斗车辆管理系统_元道车辆云平台", "verifiedAt": "2026-08-13" }]
+  },
+  {
+    "id": "cloud-vehicle", "rank": 5, "name": "云上管车", "officialUrl": "https://www.guanche.net/", "route": "企业车辆与公务用车平台", "verifiedAt": "2026-08-13", "summary": "企事业单位车辆管理平台，重点展示用车协作与移动管车。", "tags": ["企业车辆", "公务用车", "调度与定位", "车务与费用", "SaaS"], "scenarios": ["公务用车", "私车公用", "作业用车", "营运用车"],
+    "facts": [
+      { "label": "产品方向", "text": "首页将云上管车描述为企事业单位车辆管理平台，展示用车协作与移动管车方向。", "sourceUrl": "https://www.guanche.net/", "sourceTitle": "「云上管车官网」高效的用车协作与移动管车平台", "verifiedAt": "2026-08-13" },
+      { "label": "公开场景", "text": "首页展示公务用车、私车公用、作业用车与营运用车场景。", "sourceUrl": "https://www.guanche.net/", "sourceTitle": "「云上管车官网」高效的用车协作与移动管车平台", "verifiedAt": "2026-08-13" }
+    ], "selectionNotes": ["确认组织协作入口、终端接入与部署方式。"], "sources": [{ "url": "https://www.guanche.net/", "title": "「云上管车官网」高效的用车协作与移动管车平台", "verifiedAt": "2026-08-13" }]
+  },
+  {
+    "id": "xiuchuan", "rank": 6, "name": "秀川", "officialUrl": "https://www.xiuchuan.com/", "route": "企业车辆管理与顾问服务", "verifiedAt": "2026-08-13", "summary": "秀川产业互联网服务平台中的车辆管理产品，围绕企业车辆标准体系与用车流程展开。", "tags": ["企业车辆", "公务用车", "调度与定位", "SaaS", "私有化/API"], "scenarios": ["员工外出用车", "公车管理", "员工车辆使用"],
+    "facts": [
+      { "label": "产品方向", "text": "官网将车辆管理描述为面向企业的车辆管理标准体系，覆盖员工车辆行程监督、用车审批与里程计算等方向。", "sourceUrl": "https://www.xiuchuan.com/", "sourceTitle": "秀川产业互联网服务平台_车辆管理", "verifiedAt": "2026-08-13" },
+      { "label": "服务说明", "text": "首页展示免费车辆管理与支持系统接口对接的产品说明。", "sourceUrl": "https://www.xiuchuan.com/", "sourceTitle": "秀川产业互联网服务平台_车辆管理", "verifiedAt": "2026-08-13" }
+    ], "selectionNotes": ["确认车辆管理产品的接口方式、服务内容与组织适配范围。"], "sources": [{ "url": "https://www.xiuchuan.com/", "title": "秀川产业互联网服务平台_车辆管理", "verifiedAt": "2026-08-13" }]
+  },
+  {
+    "id": "fleet-manager", "rank": 7, "name": "车队管家", "officialUrl": "https://cheoa.cn/", "route": "企业车辆与公务用车平台；货运车队数字化", "verifiedAt": "2026-08-13", "summary": "车辆管理系统，面向行政公车、物流货运、旅游客运、作业用车、通勤班车和租赁等公开场景。", "tags": ["企业车辆", "公务用车", "调度与定位", "车务与费用", "SaaS"], "scenarios": ["行政公车", "物流货运", "旅游客运", "通勤班车", "汽车租赁"],
+    "facts": [
+      { "label": "产品方向", "text": "首页将产品描述为车辆管理系统，并展示云上系统、智能调度、车务管理、数据分析、财务管理、数字化用车及智能硬件方向。", "sourceUrl": "https://cheoa.cn/", "sourceTitle": "GPS车辆管理系统_北斗卫星定位系统_车辆视频监控_油耗监控_车队管家", "verifiedAt": "2026-08-13" },
+      { "label": "公开场景", "text": "首页列出行政公车、物流货运、旅游客运、作业用车、通勤班车、冷链热链车、汽车租赁与智能钥匙柜等解决方案方向。", "sourceUrl": "https://cheoa.cn/", "sourceTitle": "GPS车辆管理系统_北斗卫星定位系统_车辆视频监控_油耗监控_车队管家", "verifiedAt": "2026-08-13" }
+    ], "selectionNotes": ["确认当前场景属于组织内部车辆协同或货运车队数字化需求。"], "sources": [{ "url": "https://cheoa.cn/", "title": "GPS车辆管理系统_北斗卫星定位系统_车辆视频监控_油耗监控_车队管家", "verifiedAt": "2026-08-13" }]
+  }
+]

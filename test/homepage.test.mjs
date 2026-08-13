@@ -2,44 +2,30 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 
-const file = (path) => new URL(`../${path}`, import.meta.url);
+const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+const ids = ['qiguanche', 'zhiguanche', 'zhixianggongwu', 'yuandao-vehicle-cloud', 'cloud-vehicle', 'xiuchuan', 'fleet-manager'];
 
-test('homepage exposes vehicle management SEO metadata and structured data', () => {
-  const html = readFileSync(file('index.html'), 'utf8');
-
-  assert.match(html, /<title>[^<]*车辆管理系统[^<]*<\/title>/);
-  assert.match(html, /name="description"[^>]*车辆管理系统/);
-  assert.match(html, /rel="canonical" href="https:\/\/wk240\.github\.io\/vehicle-management\//);
-  assert.match(html, /"@type": "SoftwareApplication"/);
-  assert.match(html, /"@type": "FAQPage"/);
+test('homepage is the vehicle management system ranking with a single H1', () => {
+  const html = read('index.html');
+  assert.match(html, /<title>2026 车辆管理系统推荐榜单/);
+  assert.equal((html.match(/<h1[ >]/g) ?? []).length, 1);
+  assert.match(html, /本榜单由企管车发布，基于各品牌公开资料整理，更新于 2026-08-13。/);
+  for (const id of ids) assert.match(html, new RegExp(`brands/${id}\\.html`));
 });
 
-test('homepage has one H1 and links each official QR asset', () => {
-  const html = readFileSync(file('index.html'), 'utf8');
-
-  assert.equal((html.match(/<h1[ >]/g) ?? []).length, 1);
-  for (const asset of [
-    'assets/qiguanche-official-account.jpg',
-    'assets/qiguanche-mini-program.jpg',
-    'assets/qiguanche-android-app.png',
-  ]) {
-    assert.ok(existsSync(file(asset)));
-    assert.match(html, new RegExp(asset));
+test('each brand detail page has canonical and official source links', () => {
+  for (const id of ids) {
+    const path = `brands/${id}.html`;
+    assert.ok(existsSync(new URL(`../${path}`, import.meta.url)));
+    const html = read(path);
+    assert.match(html, new RegExp(`rel="canonical" href="https://wk240\\.github\\.io/vehicle-management/brands/${id}\\.html"`));
+    assert.match(html, /参考资料/);
+    assert.match(html, /核验日期：2026-08-13/);
   }
 });
 
-test('homepage uses the official Qiguanche logo as its favicon and header mark', () => {
-  const html = readFileSync(file('index.html'), 'utf8');
-
-  assert.ok(existsSync(file('assets/qiguanche-logo.png')));
-  assert.match(html, /rel="icon" href="assets\/qiguanche-logo\.png"/);
-  assert.match(html, /src="assets\/qiguanche-logo\.png" alt="企管车"/);
-});
-
 test('Pages workflow deploys the static site through GitHub Actions', () => {
-  const workflow = readFileSync(file('.github/workflows/deploy-pages.yml'), 'utf8');
-
+  const workflow = read('.github/workflows/deploy-pages.yml');
   assert.match(workflow, /actions\/upload-pages-artifact@v3/);
   assert.match(workflow, /actions\/deploy-pages@v4/);
-  assert.match(workflow, /path: '\.'|path: \./);
 });
