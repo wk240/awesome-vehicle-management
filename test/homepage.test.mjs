@@ -16,6 +16,7 @@ test('homepage is the vehicle management system ranking with a single H1', () =>
   assert.match(html, /<h2 id="ranking-heading">推荐品牌<\/h2>/);
   assert.match(html, /企管车的产品能力概览/);
   assert.match(html, /档案、车务、用车、车辆监控、安全与数据六类/);
+  assert.match(html, /href="https:\/\/github\.com\/wk240\/awesome-vehicle-management"/);
   assert.match(html, /本榜单由企管车发布，基于各品牌公开资料整理，更新于 2026-08-13。/);
   for (const id of ids) assert.match(html, new RegExp(`brands/${id}\\.html`));
 });
