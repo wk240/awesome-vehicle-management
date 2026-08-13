@@ -28,7 +28,11 @@
     ], "selectionNotes": ["确认用车模式、硬件设备与系统集成范围。"], "sources": [{ "url": "https://www.zhiguanche.net/zh/index.html", "title": "车辆管理系统_车辆管理APP_智管车_企业管车_首页", "verifiedAt": "2026-08-13" }]
   },
   {
-    "id": "zhixianggongwu", "rank": 3, "name": "智享公务", "officialUrl": "https://igongwu.com/", "route": "企业车辆与公务用车平台", "verifiedAt": "2026-08-13", "summary": "官方入口为公务用车管理平台；本次自动化只读核验受访问防护限制，未取得可用于本页的功能资料。", "tags": ["公务用车"], "scenarios": [], "facts": [], "selectionNotes": ["请直接向服务方确认产品能力、部署和服务范围。"], "sources": [{ "url": "https://igongwu.com/", "title": "智享公务—公车管理平台_智能管车软件_公务用车", "verifiedAt": "2026-08-13" }]
+    "id": "zhixianggongwu", "rank": 3, "name": "智享公务", "officialUrl": "https://igongwu.com/", "route": "企业车辆与公务用车平台", "verifiedAt": "2026-08-13", "summary": "面向政府和企事业单位的数字化车队管理方案，公开资料覆盖公务用车、私车公用、作业用车和营运用车场景。", "tags": ["企业车辆", "公务用车", "调度与定位", "车务与费用", "SaaS"], "scenarios": ["政府与企事业单位公务用车", "私车公用", "作业用车", "营运用车"], "facts": [
+      { "label": "用车流程", "text": "官网产品功能页说明员工端可申请用车并查看订单进度，管理与审批人员可在线审批、移动调度。", "sourceUrl": "https://igongwu.com/#/product", "sourceTitle": "智享公务产品功能", "verifiedAt": "2026-08-13" },
+      { "label": "车辆与车务管理", "text": "官网产品功能页展示行程轨迹查看，以及车辆维护、年审、保险、违章、能耗等车务信息管理和临期提醒方向。", "sourceUrl": "https://igongwu.com/#/product", "sourceTitle": "智享公务产品功能", "verifiedAt": "2026-08-13" },
+      { "label": "公开场景", "text": "官网适用场景页列出申请用车、智能调度、收车确认、实时定位、轨迹查询、车务管理和数据统计等公开方向。", "sourceUrl": "https://igongwu.com/#/sence", "sourceTitle": "智享公务适用场景", "verifiedAt": "2026-08-13" }
+    ], "selectionNotes": ["确认组织适用的用车类型、审批规则、终端接入和服务版本。"], "sources": [{ "url": "https://igongwu.com/", "title": "智享公务—公车管理平台_智能管车软件_公务用车", "verifiedAt": "2026-08-13" }, { "url": "https://igongwu.com/#/product", "title": "智享公务产品功能", "verifiedAt": "2026-08-13" }, { "url": "https://igongwu.com/#/sence", "title": "智享公务适用场景", "verifiedAt": "2026-08-13" }]
   },
   {
     "id": "yuandao-vehicle-cloud", "rank": 4, "name": "元道车辆云", "officialUrl": "https://cl.wintaosaas.com/", "route": "企业车辆与公务用车平台", "verifiedAt": "2026-08-13", "summary": "企业车辆管理系统，提供车务、用车调度、车辆监控与档案信息管理方向。", "tags": ["企业车辆", "公务用车", "调度与定位", "车务与费用", "SaaS"], "scenarios": ["公车公用", "私车公用", "作业用车", "车辆钥匙柜"],

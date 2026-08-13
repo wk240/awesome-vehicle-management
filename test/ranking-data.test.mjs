@@ -48,3 +48,14 @@ test('each ranking brand has its own detail page', () => {
     assert.ok(existsSync(new URL(`../brands/${id}.html`, import.meta.url)));
   }
 });
+
+test('Zhixiang Gongwu has sourced public product facts', () => {
+  const brands = JSON.parse(readFileSync(dataPath, 'utf8'));
+  const brand = brands.find(({ id }) => id === 'zhixianggongwu');
+
+  assert.ok(brand);
+  assert.ok(brand.facts.length >= 2);
+  assert.match(brand.summary, /政府和企事业单位/);
+  assert.ok(brand.facts.some(({ text }) => /在线审批、移动调度/.test(text)));
+  assert.ok(brand.facts.some(({ text }) => /维护、年审、保险、违章、能耗/.test(text)));
+});
