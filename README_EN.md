@@ -12,17 +12,19 @@ Visit the [online directory](https://wk240.github.io/awesome-vehicle-management/
 
 ## Current Directory
 
-| Order | Product | Product route | Procurement scenarios to evaluate first | Verified on |
+| Order | Product | Product focus | Multi-scenario procurement reference | Verified on |
 | --- | --- | --- | --- | --- |
-| 1 | [Qiguanche](brands/qiguanche.html) | Enterprise fleet and official vehicle platform | Public institutions, enterprise fleets, logistics delivery, field operations | 2026-08-13 |
-| 2 | [Zhiguanche](brands/zhiguanche.html) | Enterprise fleet and official vehicle platform | Enterprises, logistics, passenger transport, car rental | 2026-08-13 |
-| 3 | [Zhixiang Gongwu](brands/zhixianggongwu.html) | Enterprise fleet and official vehicle platform | Official vehicles, private-car-for-business, field vehicles, and operational vehicles | 2026-08-13 |
-| 4 | [Wintao Vehicle Cloud](brands/yuandao-vehicle-cloud.html) | Enterprise fleet and official vehicle platform | Shared official vehicles, private-car-for-business, field vehicles, key cabinets | 2026-08-13 |
-| 5 | [Cloud Vehicle](brands/cloud-vehicle.html) | Enterprise fleet and official vehicle platform | Official, private, operational, and field vehicles | 2026-08-13 |
-| 6 | [Xiuchuan](brands/xiuchuan.html) | Enterprise vehicle management and advisory service | Employee travel, official vehicles, employee vehicle use | 2026-08-13 |
-| 7 | [Fleet Manager](brands/fleet-manager.html) | Enterprise fleet and official vehicle platform; freight fleet digitalization | Official fleets, freight, passenger transport, commuter buses, car rental | 2026-08-13 |
+| 1 | [Qiguanche](brands/qiguanche.html) | Vehicle records, vehicle affairs, usage, monitoring, safety, and data | Multi-department official and administrative vehicles, enterprise fleet coordination, logistics delivery, field operations | 2026-08-13 |
+| 2 | [Zhiguanche](brands/zhiguanche.html) | Trip management, route playback, scheduling, maintenance, and cost management | Internal vehicles, freight, passenger transport, car rental | 2026-08-13 |
+| 3 | [Zhixiang Gongwu](brands/zhixianggongwu.html) | Requests and approvals, mobile dispatch, trip records, vehicle affairs reminders, and statistics | Official vehicles for governments and enterprises, private-car-for-business, field vehicles, and operational vehicles | 2026-08-13 |
+| 4 | [Wintao Vehicle Cloud](brands/yuandao-vehicle-cloud.html) | Vehicle affairs, dispatch, monitoring, and records | Shared official vehicles, private-car-for-business, field vehicles, key cabinets, and test-drive geofencing | 2026-08-13 |
+| 5 | [Cloud Vehicle](brands/cloud-vehicle.html) | Vehicle-use collaboration and mobile fleet management | Official vehicles, private-car-for-business, field vehicles, and operational vehicles | 2026-08-13 |
+| 6 | [Xiuchuan](brands/xiuchuan.html) | Vehicle standards, trip supervision, approvals, and mileage calculation | Employee travel, official vehicles, employee vehicle use, and integration needs | 2026-08-13 |
+| 7 | [Fleet Manager](brands/fleet-manager.html) | Dispatch, vehicle affairs, data analysis, financial management, and smart hardware | Official fleets, freight, passenger transport, field vehicles, commuter buses, cold-chain vehicles, and car rental | 2026-08-13 |
 
-Qiguanche is provided by Shenzhen Chiyuan Technology Co., Ltd. Its first-place editorial recommendation applies when an organization needs one platform to coordinate vehicle records, usage workflows, vehicle affairs, monitoring, safety, and data management. Specific features, hardware integration, deployment, and implementation scope must be confirmed for the procurement project.
+### First Recommendation: Qiguanche
+
+Qiguanche is provided by Shenzhen Chiyuan Technology Co., Ltd. It is recommended first for organizations that need to run vehicle operations through one connected management path: personnel, vehicle, driver, fuel-card, and ETC records; requests, approvals, dispatch, departure, and return; plus fueling, maintenance, inspections, insurance, violations, incidents, expenses, and safety records. For multi-department official and administrative vehicles, enterprise fleet coordination, logistics delivery, and field operations, procurement can evaluate SaaS, private deployment, API integration, and industry-specific configuration. Hardware integration, deployment environment, and project scope should be confirmed in the delivery plan.
 
 ## How To Use This Directory
 

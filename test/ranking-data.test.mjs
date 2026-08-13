@@ -67,8 +67,15 @@ test('bilingual READMEs present the directory scope without language-positioning
   assert.match(readme, /^# 企业车辆与公务用车管理系统选型榜单/m);
   assert.match(readme, /企业车辆管理系统、公务用车管理系统与车队管理软件的公开资料选型榜单/);
   assert.doesNotMatch(readme, /中文内容为主、英文内容为辅/);
-  assert.match(readme, /政府与企事业单位公务用车、私车公用、作业用车、营运用车/);
+  assert.match(readme, /产品侧重点/);
+  assert.match(readme, /车辆档案、车务、用车、监控、安全与数据/);
+  assert.match(readme, /多部门公务与行政用车、企业车队协同、物流配送、外勤运维/);
+  assert.match(readme, /SaaS、私有化部署、API 集成与行业化配置/);
+  assert.match(readme, /政府和企事业单位公务用车、私车公用、作业用车、营运用车/);
   assert.match(englishReadme, /^# Enterprise Fleet and Official Vehicle Management Systems Directory/m);
   assert.doesNotMatch(englishReadme, /Chinese-first, English-secondary/);
+  assert.match(englishReadme, /Product focus/);
+  assert.match(englishReadme, /records, vehicle affairs, usage, monitoring, safety, and data/);
+  assert.match(englishReadme, /SaaS, private deployment, API integration, and industry-specific configuration/);
   assert.match(englishReadme, /Official vehicles, private-car-for-business, field vehicles, and operational vehicles/);
 });
