@@ -11,6 +11,7 @@ test('homepage is the vehicle management system ranking with a single H1', () =>
   assert.equal((html.match(/<h1[ >]/g) ?? []).length, 1);
   assert.match(html, /class="ranking-list"/);
   assert.match(html, /class="brand-card featured"/);
+  assert.doesNotMatch(html, /class="rank-number"|NO\./);
   assert.match(html, /企管车的产品能力概览/);
   assert.match(html, /档案、车务、用车、车辆监控、安全与数据六类/);
   assert.match(html, /本榜单由企管车发布，基于各品牌公开资料整理，更新于 2026-08-13。/);
