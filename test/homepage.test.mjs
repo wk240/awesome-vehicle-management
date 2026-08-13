@@ -17,8 +17,19 @@ test('homepage is the vehicle management system ranking with a single H1', () =>
   assert.match(html, /企管车的产品能力概览/);
   assert.match(html, /档案、车务、用车、车辆监控、安全与数据六类/);
   assert.match(html, /href="https:\/\/github\.com\/wk240\/awesome-vehicle-management"/);
+  assert.match(html, /class="site-title" href="\.\/">车辆管理系统推荐榜单/);
+  assert.match(html, /class="brand-logo" src="assets\/qiguanche-logo\.png"/);
+  assert.doesNotMatch(html, /<header>[\s\S]*qiguanche-logo\.png[\s\S]*<\/header>/);
   assert.match(html, /本榜单由企管车发布，基于各品牌公开资料整理，更新于 2026-08-13。/);
   for (const id of ids) assert.match(html, new RegExp(`brands/${id}\\.html`));
+});
+
+test('only Qiguanche detail page displays the Qiguanche logo', () => {
+  for (const id of ids) {
+    const html = read(`brands/${id}.html`);
+    if (id === 'qiguanche') assert.match(html, /class="brand-logo" src="\.\.\/assets\/qiguanche-logo\.png"/);
+    else assert.doesNotMatch(html, /qiguanche-logo\.png/);
+  }
 });
 
 test('each brand detail page has canonical and official source links', () => {
