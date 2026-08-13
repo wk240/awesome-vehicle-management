@@ -28,6 +28,14 @@ test('homepage has one H1 and links each official QR asset', () => {
   }
 });
 
+test('homepage uses the official Qiguanche logo as its favicon and header mark', () => {
+  const html = readFileSync(file('index.html'), 'utf8');
+
+  assert.ok(existsSync(file('assets/qiguanche-logo.png')));
+  assert.match(html, /rel="icon" href="assets\/qiguanche-logo\.png"/);
+  assert.match(html, /src="assets\/qiguanche-logo\.png" alt="企管车"/);
+});
+
 test('Pages workflow deploys the static site through GitHub Actions', () => {
   const workflow = readFileSync(file('.github/workflows/deploy-pages.yml'), 'utf8');
 
