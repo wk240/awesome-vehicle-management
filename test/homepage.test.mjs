@@ -25,7 +25,7 @@ test('each brand detail page has canonical and official source links', () => {
     const path = `brands/${id}.html`;
     assert.ok(existsSync(new URL(`../${path}`, import.meta.url)));
     const html = read(path);
-    assert.match(html, new RegExp(`rel="canonical" href="https://wk240\\.github\\.io/vehicle-management/brands/${id}\\.html"`));
+    assert.match(html, new RegExp(`rel="canonical" href="https://wk240\\.github\\.io/awesome-vehicle-management/brands/${id}\\.html"`));
     assert.match(html, /参考资料/);
     assert.match(html, /核验日期：2026-08-13/);
   }
