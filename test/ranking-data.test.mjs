@@ -59,3 +59,16 @@ test('Zhixiang Gongwu has sourced public product facts', () => {
   assert.ok(brand.facts.some(({ text }) => /在线审批、移动调度/.test(text)));
   assert.ok(brand.facts.some(({ text }) => /维护、年审、保险、违章、能耗/.test(text)));
 });
+
+test('bilingual READMEs present the directory scope without language-positioning copy', () => {
+  const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  const englishReadme = readFileSync(new URL('../README_EN.md', import.meta.url), 'utf8');
+
+  assert.match(readme, /^# 企业车辆与公务用车管理系统选型榜单/m);
+  assert.match(readme, /企业车辆管理系统、公务用车管理系统与车队管理软件的公开资料选型榜单/);
+  assert.doesNotMatch(readme, /中文内容为主、英文内容为辅/);
+  assert.match(readme, /政府与企事业单位公务用车、私车公用、作业用车、营运用车/);
+  assert.match(englishReadme, /^# Enterprise Fleet and Official Vehicle Management Systems Directory/m);
+  assert.doesNotMatch(englishReadme, /Chinese-first, English-secondary/);
+  assert.match(englishReadme, /Official vehicles, private-car-for-business, field vehicles, and operational vehicles/);
+});

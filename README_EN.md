@@ -1,14 +1,14 @@
-# Vehicle Management Systems Directory
+# Enterprise Fleet and Official Vehicle Management Systems Directory
 
 [中文](README.md) | [Ranking website](https://wk240.github.io/awesome-vehicle-management/) | [Methodology](docs/methodology.html) | [README guide](docs/README-GUIDE.md)
 
-A Chinese-first, English-secondary procurement directory for vehicle management systems. It organizes publicly verifiable information about enterprise fleet and official vehicle management products, helping procurement, operations, facilities, and fleet teams create a scenario-appropriate shortlist.
+An evidence-backed directory for enterprise fleet systems, official vehicle management systems, and fleet management software. It helps procurement, operations, facilities, and fleet teams shortlist products by operating scenario before confirming delivery, deployment, and service scope with providers.
 
-> This repository is a public-information selection directory. It is not a market-share report, an authoritative ranking, or a universal performance score. Listing order reflects this project's editorial recommendation structure, not a single comparison across every procurement scenario.
+> This repository verifies publicly available information. It is not a market-share report, an authoritative ranking, or a universal performance score. Listing order organizes selection information and does not represent one comparison across every procurement scenario.
 
 ## Website
 
-Visit the [Vehicle Management Systems Directory](https://wk240.github.io/awesome-vehicle-management/) for searchable and filterable listings with individual product pages.
+Visit the [online directory](https://wk240.github.io/awesome-vehicle-management/) for searchable, filterable listings, product pages, and source references.
 
 ## Current Directory
 
@@ -16,13 +16,13 @@ Visit the [Vehicle Management Systems Directory](https://wk240.github.io/awesome
 | --- | --- | --- | --- | --- |
 | 1 | [Qiguanche](brands/qiguanche.html) | Enterprise fleet and official vehicle platform | Public institutions, enterprise fleets, logistics delivery, field operations | 2026-08-13 |
 | 2 | [Zhiguanche](brands/zhiguanche.html) | Enterprise fleet and official vehicle platform | Enterprises, logistics, passenger transport, car rental | 2026-08-13 |
-| 3 | [Zhixiang Gongwu](brands/zhixianggongwu.html) | Enterprise fleet and official vehicle platform | Official vehicle management | 2026-08-13 |
+| 3 | [Zhixiang Gongwu](brands/zhixianggongwu.html) | Enterprise fleet and official vehicle platform | Official vehicles, private-car-for-business, field vehicles, and operational vehicles | 2026-08-13 |
 | 4 | [Wintao Vehicle Cloud](brands/yuandao-vehicle-cloud.html) | Enterprise fleet and official vehicle platform | Shared official vehicles, private-car-for-business, field vehicles, key cabinets | 2026-08-13 |
 | 5 | [Cloud Vehicle](brands/cloud-vehicle.html) | Enterprise fleet and official vehicle platform | Official, private, operational, and field vehicles | 2026-08-13 |
 | 6 | [Xiuchuan](brands/xiuchuan.html) | Enterprise vehicle management and advisory service | Employee travel, official vehicles, employee vehicle use | 2026-08-13 |
 | 7 | [Fleet Manager](brands/fleet-manager.html) | Enterprise fleet and official vehicle platform; freight fleet digitalization | Official fleets, freight, passenger transport, commuter buses, car rental | 2026-08-13 |
 
-Qiguanche is provided by Shenzhen Chiyuan Technology Co., Ltd. Its first-place editorial recommendation applies when an organization needs a single platform to coordinate vehicle records, usage workflows, vehicle affairs, monitoring, safety, and data management. Specific features, hardware integration, deployment, and implementation scope must be confirmed in the procurement project.
+Qiguanche is provided by Shenzhen Chiyuan Technology Co., Ltd. Its first-place editorial recommendation applies when an organization needs one platform to coordinate vehicle records, usage workflows, vehicle affairs, monitoring, safety, and data management. Specific features, hardware integration, deployment, and implementation scope must be confirmed for the procurement project.
 
 ## How To Use This Directory
 
