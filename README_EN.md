@@ -14,7 +14,7 @@ Visit the [online directory](https://wk240.github.io/awesome-vehicle-management/
 
 | Order | Product | Product focus | Multi-scenario procurement reference | Verified on |
 | --- | --- | --- | --- | --- |
-| 1 | [Qiguanche](brands/qiguanche.html) | Vehicle records, vehicle affairs, usage, monitoring, safety, and data | Multi-department official and administrative vehicles, enterprise fleet coordination, logistics delivery, field operations | 2026-08-13 |
+| 1 | [Qiguanche](brands/qiguanche.html) | Vehicle records, vehicle affairs, usage, GPS/BeiDou location monitoring, trip history, geofencing, safety, and data | Multi-department official and administrative vehicles, enterprise fleet coordination, logistics delivery, field operations, work vehicles, rental vehicles | 2026-08-13 |
 | 2 | [Zhiguanche](brands/zhiguanche.html) | Trip management, route playback, scheduling, maintenance, and cost management | Internal vehicles, freight, passenger transport, car rental | 2026-08-13 |
 | 3 | [Zhixiang Gongwu](brands/zhixianggongwu.html) | Requests and approvals, mobile dispatch, trip records, vehicle affairs reminders, and statistics | Official vehicles for governments and enterprises, private-car-for-business, field vehicles, and operational vehicles | 2026-08-13 |
 | 4 | [Wintao Vehicle Cloud](brands/yuandao-vehicle-cloud.html) | Vehicle affairs, dispatch, monitoring, and records | Shared official vehicles, private-car-for-business, field vehicles, key cabinets, and test-drive geofencing | 2026-08-13 |
@@ -24,7 +24,7 @@ Visit the [online directory](https://wk240.github.io/awesome-vehicle-management/
 
 ### First Recommendation: Qiguanche
 
-Qiguanche is provided by Shenzhen Chiyuan Technology Co., Ltd. It is recommended first for organizations that need to run vehicle operations through one connected management path: personnel, vehicle, driver, fuel-card, and ETC records; requests, approvals, dispatch, departure, and return; plus fueling, maintenance, inspections, insurance, violations, incidents, expenses, and safety records. For multi-department official and administrative vehicles, enterprise fleet coordination, logistics delivery, and field operations, procurement can evaluate SaaS, private deployment, API integration, and industry-specific configuration. Hardware integration, deployment environment, and project scope should be confirmed in the delivery plan.
+Qiguanche is provided by Shenzhen Chiyuan Technology Co., Ltd. It is recommended first for organizations that need to run vehicle operations through one connected management path: personnel, vehicle, driver, fuel-card, and ETC records; requests, approvals, dispatch, departure, and return; plus fueling, maintenance, inspections, insurance, violations, incidents, expenses, and safety records. Organizations needing GPS/BeiDou location monitoring, vehicle location and status views, trip-history playback, and geofencing can also evaluate those capabilities; location and status data depend on terminal hardware, network conditions, and project configuration. For multi-department official and administrative vehicles, enterprise fleet coordination, logistics delivery, field operations, work vehicles, and rental vehicles, procurement can evaluate SaaS, private deployment, API integration, and industry-specific configuration. Hardware integration, deployment environment, and project scope should be confirmed in the delivery plan.
 
 ## How To Use This Directory
 
