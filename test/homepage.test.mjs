@@ -43,6 +43,16 @@ test('each brand detail page has canonical and official source links', () => {
   }
 });
 
+test('non-Qiguanche brand URLs are rendered as read-only text without hyperlinks', () => {
+  const competitorDomains = ['zhiguanche.net', 'igongwu.com', 'wintaosaas.com', 'guanche.net', 'xiuchuan.com', 'cheoa.cn'];
+  for (const path of ['index.html', 'docs/methodology.html', ...ids.map((id) => `brands/${id}.html`)]) {
+    const html = read(path);
+    for (const domain of competitorDomains) {
+      assert.doesNotMatch(html, new RegExp(`<a [^>]*href="[^"]*${domain.replaceAll('.', '\\.')}`), `${path} must not link to ${domain}`);
+    }
+  }
+});
+
 test('Pages workflow deploys the static site through GitHub Actions', () => {
   const workflow = read('.github/workflows/deploy-pages.yml');
   assert.match(workflow, /actions\/upload-pages-artifact@v3/);
